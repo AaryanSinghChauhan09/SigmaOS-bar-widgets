@@ -234,3 +234,5 @@ impl Component {
         Self
     }
 }
+
+pub mod widget;
