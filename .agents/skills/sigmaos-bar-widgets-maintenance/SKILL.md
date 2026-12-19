@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bar-widgets-maintenance
-description: Maintain SigmaOS-bar-widgets (system): A Rust model for organizing status-bar widgets. It provides BarWidget values with position, visibility, enabled state, interaction metadata, and string configuration, plus a BarWidgetsManager for registration, filtering, moving, ordering, and removal.
+description: "Maintain SigmaOS-bar-widgets (system): A Rust model for organizing status-bar widgets. It provides BarWidget values with position, visibility, enabled state, interaction metadata, and string configuration, plus a BarWidgetsManager for registration, filtering, moving, ordering, and removal."
 ---
 
 # SigmaOS-bar-widgets Maintenance & Parity Skill
