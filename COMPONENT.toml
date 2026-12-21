@@ -7,7 +7,7 @@ description = "A Rust model for organizing status-bar widgets. It provides BarWi
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-bar-widgets"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
