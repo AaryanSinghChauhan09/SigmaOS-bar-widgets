@@ -4,7 +4,7 @@ A Rust model for organizing status-bar widgets. It provides BarWidget values wit
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-bar-widgets`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
