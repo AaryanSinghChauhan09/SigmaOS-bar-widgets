@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "A Rust model for organizing status-bar widgets. It provides BarWidget values with position, visibility, enabled state, interaction metadata, and string configuration, plus a BarWidgetsManager for registration, filtering, moving, ordering, and removal."
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
